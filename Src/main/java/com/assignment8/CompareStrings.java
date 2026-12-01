@@ -1,0 +1,21 @@
+package com.assignment8;
+public class CompareStrings {
+    public static void main(String[] args) {
+        String first = "This is Exercise 1";
+        String second = "This is Exercise 2";
+        int comparison = first.compareTo(second);
+        String relationship;
+
+        if (comparison < 0) {
+            relationship = "less than";
+        } else if (comparison > 0) {
+            relationship = "greater than";
+        } else {
+            relationship = "equal to";
+        }
+
+        System.out.println("String 1: " + first);
+        System.out.println("String 2: " + second);
+        System.out.println("\"" + first + "\" is " + relationship + " \"" + second + "\"");
+    }
+}
