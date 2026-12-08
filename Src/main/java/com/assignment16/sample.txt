@@ -1,0 +1,4 @@
+Hello Java
+Welcome to File Handling
+Practice programming
+Learn every day
